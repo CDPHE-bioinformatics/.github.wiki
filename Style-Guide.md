@@ -1,12 +1,16 @@
+# Style Guide
+
+
 ## GitHub
 
 **Q: How do we name and format git repositories?**
 
 A: Here are some general guidelines:
-  - Git repositories should use lower case letters (when able) and use dashes (“-”) for spaces.
-  - For public repos (e.g. these repos are synced with DockerHub) you should include “CDPHE” in the repo name. 
-  - If including the organism in the repo use the organism name and not the project type. Eg. Use “SARS-CoV-2” instead of “cov” or “covwwt”. Use “influenza” instead of “flu” or “fluwwt”.  
-  - The name “sandbox” is reserved for temporary repos where projects may require sharing code between team members. 
+
+- Git repositories should use lower case letters (when able) and use dashes (“-”) for spaces.
+- For public repos (e.g. these repos are synced with DockerHub) you should include “CDPHE” in the repo name.
+- If including the organism in the repo use the organism name and not the project type. Eg. Use “SARS-CoV-2” instead of “cov” or “covwwt”. Use “influenza” instead of “flu” or “fluwwt”.  
+- The name “sandbox” is reserved for temporary repos where projects may require sharing code between team members.
 
 Examples: `CDPHE-influenza`, `CDPHE-SARS-CoV-2`, `sandbox-influenza-wastewater`
 
