@@ -1,6 +1,5 @@
 ## GitHub
 
-
 **Q: How do we name and format git repositories?**
 
 A: Here are some general guidelines:
