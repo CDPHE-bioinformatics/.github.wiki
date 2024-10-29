@@ -1,7 +1,6 @@
 # Welcome to the CDPHE Bioinformatics Unit Wiki
 
-Please vist our [GitHuB Organization](https://github.com/CDPHE-bioinformatics) for
-more information about our unit.
+Please vist our [GitHuB Organization](https://github.com/CDPHE-bioinformatics) for more information about our unit.
 
 ## Contents
 
@@ -10,5 +9,4 @@ more information about our unit.
 
 ## License
 
-Onless otherwise stated, our code is released under GNU General Public License
-v3.0.
+Onless otherwise stated, our code is released under GNU General Public License v3.0.

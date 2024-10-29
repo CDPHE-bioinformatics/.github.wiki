@@ -1,9 +1,11 @@
+# Contributing
+
 ## Open a GitHub Issue
 
 1. Open an issue on github. To do so go to the repo with the code you want to request changes on and click on “Issues” in the top menu bar. Then click on the green “New Issue” button in the upper right corner.
 
     - Create an issue: [Creating an issue - GitHub Docs](https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-an-issue)
- 
+
 2. Select from one of our templates ([CDPHE-bioinformatics github issue templates](https://github.com/CDPHE-bioinformatics/.github/tree/main/.github/ISSUE_TEMPLATE))- Bug template, Feature request template, or Requirement template - to format your issue; however these templates are flexible.
 
     - Bug template - use when you are addressing a bug in the code that must be fixed
